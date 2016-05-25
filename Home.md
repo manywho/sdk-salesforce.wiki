@@ -34,7 +34,7 @@ https://github.com/manywho/sdk-salesforce/blob/master/README.md
 
 #### Enable Identity Features
 
-We can set up salesforce.com so ManyWho users can login to their salesforce account without needing to use a complicated security token:
+We can set up salesforce.com so ManyWho users can login to their salesforce account without needing to enter their username and password each time:
 
 ##### OAuth2
 
