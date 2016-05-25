@@ -36,16 +36,6 @@ https://github.com/manywho/sdk-salesforce/blob/master/README.md
 
 We can set up salesforce.com so ManyWho users can login to their salesforce account without needing to use a complicated security token:
 
-##### Basic Authentication
-
-1. Under the *Administer* section, click on **Security Controls**
-2. In the displayed sub menu, click on **Network Access**
-3. On the *Network Access* screen, click on **New**
-4. For the **Start IP Address** and **End IP Address** enter: *138.91.153.142*
-5. Click on the **Save** button
-
-Repeat the above steps, but this time use the IP address of: 54.164.117.86
-
 ##### OAuth2
 
 1. Under the *Build* section, click on **Create**
