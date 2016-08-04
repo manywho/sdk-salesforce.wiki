@@ -71,7 +71,7 @@ Salesforce Username | String | ✔ | Your username or the username of an API use
 Salesforce Password | Password | ✔ | Your password or the password of an API user account. This is needed for design time access.
 Salesforce ChatterBaseUrl | String | ✔ | This is the address of your Salesforce instance captured in the instructions above e.g. https://na30.salesforce.com
 Salesforce AdminEmail | String | ✔ | Likely your email address.
-SecurityToken | Salesforce SecurityToken | String | ✘ | Your security token or the security token of an API user account. This can be needed for design time access.
+Salesforce SecurityToken | String | ✘ | Your security token or the security token of an API user account. This can be needed for design time access.
 Salesforce Consumer Secret | Password | ✘ | If you wish to leverage OAuth2 authentication, this is the Consumer Secret value you captured in the instructions above.
 Salesforce Consumer key | String | ✘ | If you wish to leverage OAuth2 authentication, this is the Consumer Key value you captured in the instructions above.
 Salesforce Authentication Strategy | String | ✘ | This can have three possible values. **Standard** (or not provided/blank): Login to Salesforce using the active user, but use the stored username/password for functions that likely need high level privileges (such as querying the User table for Approval style Flows). **SuperUser**: Login using the stored credentials for everything. This is useful for public facing Flows that need access to Salesforce data. **ActiveUser**: Login using the active user session only.
