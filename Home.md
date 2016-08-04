@@ -56,33 +56,39 @@ Once the *Connected App* is created, view the details of the app. Make a note of
 #### Configuring ManyWho
 
 1. Login to ManyWho: https://manywho.com/log-in
-2. Click on **Services** and click on **New**
-3. For the **Name**, enter: Salesforce Service
-4. For the **Connection Uri**, enter: https://salesforce.manywho.com/plugins/api/salesforce/1
-5. Click on **Update**
-6. For each of the options in the *Configuration* section, provide the values outlined in the table below. To do this:
-    1. Click on the *asterix* button
-    2. Enter the Value
-    3. Press **ctrl-S** to save the Value
-    4. Enter a name (suggested value in the table below)
-    5. Click on the *green* button to save the Value
-7. Once you have completed all of the required configuration options, click on **Update Actions & Types**
+2. Click on **Values**
+3. Create a Value for each entry in the table below (you only need the Required values). To create a Value:
+    1. Click on **New Value**
+    2. Enter the Suggested Save Name
+    3. Select the appropriate Kind for the Value
+    4. Enter the appropriate information
+    5. Save the Value
 
-Name | Suggested Save Name | Required | Description
----- | ------------------- | -------- | -----------
-AuthenticationUrl | Salesforce AuthenticationUrl | ✔ | For developer edition and production accounts, this is: https://login.salesforce.com  For sandboxes, this may be https://text.salesforce.com  If you're using your own domain, this would be the full url of your own domain.
-Username | Salesforce Username | ✔ | Your username or the username of an API user account. This is needed for design time access.
-Password | Salesforce Password | ✔ | Your password or the password of an API user account. This is needed for design time access.
-ChatterBaseUrl | Salesforce ChatterBaseUrl | ✔ | This is the address of your Salesforce instance captured in the instructions above e.g. https://na30.salesforce.com
-AdminEmail | Salesforce AdminEmail | ✔ | Likely your email address.
-SecurityToken | Salesforce SecurityToken | ✘ | Your security token or the security token of an API user account. This can be needed for design time access.
-Consumer Secret | Salesforce Consumer Secret | ✘ | If you wish to leverage OAuth2 authentication, this is the Consumer Secret value you captured in the instructions above.
-Consumer Key | Salesforce Consumer key | ✘ | If you wish to leverage OAuth2 authentication, this is the Consumer Key value you captured in the instructions above.
-Authentication Strategy | Salesforce Authentication Strategy | ✘ | This can have three possible values. **Standard** (or not provided/blank): Login to Salesforce using the active user, but use the stored username/password for functions that likely need high level privileges (such as querying the User table for Approval style Flows). **SuperUser**: Login using the stored credentials for everything. This is useful for public facing Flows that need access to Salesforce data. **ActiveUser**: Login using the active user session only.
-Default From Email | Salesforce Default From Email | ✘ | If you wish to send notification emails from ManyWho, this is usually the username of a valid email account e.g. mydemo@gmail.com
-Email Username | Salesforce Email Username | ✘ | The email username of a valid email account e.g. mydemo@gmail.com
-Email Password | Salesforce Email Password | ✘ | The email password of a valid email account.
-Email SMTP | Salesforce Email SMTP | ✘ | The SMTP server details for a valid email host e.g. smtp.gmail.com
+Name | Suggested Save Name | Kind | Required | Description
+---- | ------------------- | ---- | -------- | -----------
+AuthenticationUrl | Salesforce AuthenticationUrl | String | ✔ | For developer edition and production accounts, this is: https://login.salesforce.com  For sandboxes, this may be https://text.salesforce.com  If you're using your own domain, this would be the full url of your own domain.
+Username | Salesforce Username | String | ✔ | Your username or the username of an API user account. This is needed for design time access.
+Password | Salesforce Password | Password | ✔ | Your password or the password of an API user account. This is needed for design time access.
+ChatterBaseUrl | Salesforce ChatterBaseUrl | String | ✔ | This is the address of your Salesforce instance captured in the instructions above e.g. https://na30.salesforce.com
+AdminEmail | Salesforce AdminEmail | String | ✔ | Likely your email address.
+SecurityToken | Salesforce SecurityToken | String | ✘ | Your security token or the security token of an API user account. This can be needed for design time access.
+Consumer Secret | Salesforce Consumer Secret | Password | ✘ | If you wish to leverage OAuth2 authentication, this is the Consumer Secret value you captured in the instructions above.
+Consumer Key | Salesforce Consumer key | String | ✘ | If you wish to leverage OAuth2 authentication, this is the Consumer Key value you captured in the instructions above.
+Authentication Strategy | Salesforce Authentication Strategy | String | ✘ | This can have three possible values. **Standard** (or not provided/blank): Login to Salesforce using the active user, but use the stored username/password for functions that likely need high level privileges (such as querying the User table for Approval style Flows). **SuperUser**: Login using the stored credentials for everything. This is useful for public facing Flows that need access to Salesforce data. **ActiveUser**: Login using the active user session only.
+Default From Email | Salesforce Default From Email | String | ✘ | If you wish to send notification emails from ManyWho, this is usually the username of a valid email account e.g. mydemo@gmail.com
+Email Username | Salesforce Email Username | String | ✘ | The email username of a valid email account e.g. mydemo@gmail.com
+Email Password | Salesforce Email Password | String | ✘ | The email password of a valid email account.
+Email SMTP | Salesforce Email SMTP | String | ✘ | The SMTP server details for a valid email host e.g. smtp.gmail.com
+
+Now the Values are created:
+
+1. Click on **Services** and click on **New Service**
+2. For the **Name**, enter: Salesforce Service
+3. For the **The URL for the Service**, enter: https://salesforce.manywho.com/plugins/api/salesforce/1
+4. Click on **Continue**
+5. For each of the options in the *Configuration* section, provide the Values you created in the table above
+6. Once you have completed all of the required configuration options, click on **Continue**
+7. The Service make same time to install. Once completed, you should be taken to a confirmation screen.
 
 ### Launching a Flow from a Workflow Rule
 
