@@ -64,21 +64,21 @@ Once the *Connected App* is created, view the details of the app. Make a note of
     4. Enter the appropriate information
     5. Save the Value
 
-Name | Suggested Save Name | Kind | Required | Description
----- | ------------------- | ---- | -------- | -----------
-AuthenticationUrl | Salesforce AuthenticationUrl | String | ✔ | For developer edition and production accounts, this is: https://login.salesforce.com  For sandboxes, this may be https://text.salesforce.com  If you're using your own domain, this would be the full url of your own domain.
-Username | Salesforce Username | String | ✔ | Your username or the username of an API user account. This is needed for design time access.
-Password | Salesforce Password | Password | ✔ | Your password or the password of an API user account. This is needed for design time access.
-ChatterBaseUrl | Salesforce ChatterBaseUrl | String | ✔ | This is the address of your Salesforce instance captured in the instructions above e.g. https://na30.salesforce.com
-AdminEmail | Salesforce AdminEmail | String | ✔ | Likely your email address.
+Suggested Save Name | Kind | Required | Description
+------------------- | ---- | -------- | -----------
+Salesforce AuthenticationUrl | String | ✔ | For developer edition and production accounts, this is: https://login.salesforce.com  For sandboxes, this may be https://text.salesforce.com  If you're using your own domain, this would be the full url of your own domain.
+Salesforce Username | String | ✔ | Your username or the username of an API user account. This is needed for design time access.
+Salesforce Password | Password | ✔ | Your password or the password of an API user account. This is needed for design time access.
+Salesforce ChatterBaseUrl | String | ✔ | This is the address of your Salesforce instance captured in the instructions above e.g. https://na30.salesforce.com
+Salesforce AdminEmail | String | ✔ | Likely your email address.
 SecurityToken | Salesforce SecurityToken | String | ✘ | Your security token or the security token of an API user account. This can be needed for design time access.
-Consumer Secret | Salesforce Consumer Secret | Password | ✘ | If you wish to leverage OAuth2 authentication, this is the Consumer Secret value you captured in the instructions above.
-Consumer Key | Salesforce Consumer key | String | ✘ | If you wish to leverage OAuth2 authentication, this is the Consumer Key value you captured in the instructions above.
-Authentication Strategy | Salesforce Authentication Strategy | String | ✘ | This can have three possible values. **Standard** (or not provided/blank): Login to Salesforce using the active user, but use the stored username/password for functions that likely need high level privileges (such as querying the User table for Approval style Flows). **SuperUser**: Login using the stored credentials for everything. This is useful for public facing Flows that need access to Salesforce data. **ActiveUser**: Login using the active user session only.
-Default From Email | Salesforce Default From Email | String | ✘ | If you wish to send notification emails from ManyWho, this is usually the username of a valid email account e.g. mydemo@gmail.com
-Email Username | Salesforce Email Username | String | ✘ | The email username of a valid email account e.g. mydemo@gmail.com
-Email Password | Salesforce Email Password | String | ✘ | The email password of a valid email account.
-Email SMTP | Salesforce Email SMTP | String | ✘ | The SMTP server details for a valid email host e.g. smtp.gmail.com
+Salesforce Consumer Secret | Password | ✘ | If you wish to leverage OAuth2 authentication, this is the Consumer Secret value you captured in the instructions above.
+Salesforce Consumer key | String | ✘ | If you wish to leverage OAuth2 authentication, this is the Consumer Key value you captured in the instructions above.
+Salesforce Authentication Strategy | String | ✘ | This can have three possible values. **Standard** (or not provided/blank): Login to Salesforce using the active user, but use the stored username/password for functions that likely need high level privileges (such as querying the User table for Approval style Flows). **SuperUser**: Login using the stored credentials for everything. This is useful for public facing Flows that need access to Salesforce data. **ActiveUser**: Login using the active user session only.
+Salesforce Default From Email | String | ✘ | If you wish to send notification emails from ManyWho, this is usually the username of a valid email account e.g. mydemo@gmail.com
+Salesforce Email Username | String | ✘ | The email username of a valid email account e.g. mydemo@gmail.com
+Salesforce Email Password | String | ✘ | The email password of a valid email account.
+Salesforce Email SMTP | String | ✘ | The SMTP server details for a valid email host e.g. smtp.gmail.com
 
 Now the Values are created:
 
